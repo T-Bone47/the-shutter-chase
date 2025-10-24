@@ -1,0 +1,5 @@
+{
+  "name": "The Shutter Chase",
+  "description": "A web application for the second round of 'The Shutter Chase' scavenger hunt, where an image is slowly revealed in a grid over time.",
+  "requestFramePermissions": []
+}
